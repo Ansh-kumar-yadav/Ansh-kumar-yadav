@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**Ansh-kumar-yadav/Ansh-kumar-yadav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I am Ansh Kumar Yadav!
 
-Here are some ideas to get you started:
+## About Me
+- B.Tech CSE Student at K.R. Mangalam University.
+- Currently learning Python, Linux, and Git/GitHub.
+- Interested in Artificial Intelligence and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+| Category | Technologies |
+|---|---|
+| Languages | Python (Beginner) |
+| Tools | Git, GitHub, VS Code |
+| Concepts | Linux, Shell Scripting, Markdown |
+
+## Featured Projects
+- [CSE103 Lab - LAB3](https://github.com/Ansh-kumar-yadav/cse103-lab-LAB3)
+- Git workflows, Python programming, and documentation.
+
+## Currently Working On
+- Semester 1 lab projects.
+- Improving my programming skills.
+
+## Connect With Me
+- GitHub: https://github.com/Ansh-kumar-yadav
